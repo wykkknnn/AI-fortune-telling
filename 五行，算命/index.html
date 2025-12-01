@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="dark">
+    <title>BaZi Astrology · Discover Your Elemental Balance</title>
+    <meta name="description" content="Understand your BaZi (Four Pillars) and elemental balance. A modern, mysterious dark UI.">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div id="backdrop"></div>
+    <header class="site-header">
+      <div class="brand">
+        <div class="logo">卍</div>
+        <h1 id="mainTitle">BaZi · The Four Pillars</h1>
+      </div>
+      <p class="tagline" id="mainTagline">Ancient insights, modern clarity.</p>
+      <div class="language-switcher">
+        <button class="lang-btn active" data-lang="en">English</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel" aria-labelledby="heroTitle">
+        <h2 id="heroTitle">Reveal Your Elemental Balance</h2>
+        <p id="heroDescription" style="color:var(--muted); margin:8px 0 14px; max-width:70ch">
+          BaZi maps your birth moment to the Five Elements — Wood, Fire, Earth, Metal, and Water — unveiling tendencies and rhythms in life. Begin with a quick, privacy-friendly analysis.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="./calc.html" id="startBtn">Start Your Reading</a>
+          <a class="btn ghost" href="#learn-more" id="learnBtn">Learn more</a>
+        </div>
+      </section>
+
+      <section id="learn-more" class="panel" aria-labelledby="aboutTitle">
+        <h2 id="aboutTitle">What is BaZi?</h2>
+        <div class="cards">
+          <div class="card">
+            <h3 id="pillarsTitle">Four Pillars</h3>
+            <p id="pillarsDesc" style="color:var(--muted)">Year, Month, Day, Hour — each a stem-branch pair forming your natal pattern.</p>
+          </div>
+          <div class="card">
+            <h3 id="elementsTitle">Five Elements</h3>
+            <p id="elementsDesc" style="color:var(--muted)">A simple view of elemental strengths to sense balance and tendencies.</p>
+          </div>
+          <div class="card">
+            <h3 id="privacyTitle">Private & Fast</h3>
+            <p id="privacyDesc" style="color:var(--muted)">Runs locally in your browser. No sign-up. No data leaves your device.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p id="footerText" style="margin:0">For cultural reference only. <a href="./calc.html" style="color:var(--primary)">Go to Calculator →</a></p>
+    </footer>
+
+    <script src="./i18n.js" defer></script>
+    <script src="./main.js" defer></script>
+  </body>
+  </html>
+
+

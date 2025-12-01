@@ -1,0 +1,28 @@
+{
+  "name": "bazi-astrology",
+  "version": "1.0.0",
+  "description": "BaZi astrology calculator with AI interpretation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "lunar-javascript": "^1.7.5",
+    "openai": "^4.104.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "bazi",
+    "astrology",
+    "chinese",
+    "five-elements"
+  ],
+  "author": "玄心",
+  "license": "MIT"
+}

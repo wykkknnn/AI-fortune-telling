@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="dark">
+    <title>BaZi Calculator · 玄心</title>
+    <meta name="description" content="根据您的公历生日与时间，推算生辰八字与五行概览。">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div id="backdrop"></div>
+    <header class="site-header">
+      <div class="brand">
+        <div class="logo">卍</div>
+        <h1>玄心 · 八字五行</h1>
+      </div>
+      <p class="tagline">以时入象，以象观心</p>
+    </header>
+
+    <main class="container">
+      <section class="panel input-panel" aria-labelledby="formTitle">
+        <h2 id="formTitle">请输入您的出生信息</h2>
+        <form id="baziForm" autocomplete="on">
+          <div class="field-row">
+            <label for="birthDate">公历生日</label>
+            <input id="birthDate" name="birthDate" type="date" required>
+          </div>
+          <div class="field-row">
+            <label for="birthTime">出生时间</label>
+            <input id="birthTime" name="birthTime" type="time" step="60" required>
+          </div>
+          <div class="field-row">
+            <label for="timezone">时区</label>
+            <select id="timezone" name="timezone" required>
+              <option value="UTC+8" selected>中国标准时间（UTC+8）</option>
+              <!-- 动态加载全球时区 -->
+            </select>
+          </div>
+          <div class="field-row">
+            <label for="gender">性别（可选）</label>
+            <select id="gender" name="gender">
+              <option value="unknown" selected>不透露</option>
+              <option value="male">男</option>
+              <option value="female">女</option>
+            </select>
+          </div>
+          <div class="field-row">
+            <label for="model">AI 模型</label>
+            <select id="model" name="model">
+              <option value="gpt-4o-mini" selected>GPT-4o Mini（快速）</option>
+              <option value="gpt-5">GPT-5（深度）</option>
+            </select>
+          </div>
+          <div class="actions">
+            <button type="submit" class="btn primary">推算八字</button>
+            <button type="reset" class="btn ghost" id="resetBtn">清空</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel result-panel" aria-labelledby="resultTitle">
+        <h2 id="resultTitle">结果</h2>
+        <div id="resultCards" class="cards">
+          <!-- 动态填充 -->
+        </div>
+        <div id="advice" class="advice">
+          <!-- 动态建议 -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>仅供文化参考，不作决策依据。 <a href="./index.html" style="color:var(--primary)">English landing</a></p>
+    </footer>
+
+    <script src="./calc.js" defer></script>
+  </body>
+  </html>
+
+
+
